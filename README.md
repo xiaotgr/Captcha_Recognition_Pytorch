@@ -39,6 +39,5 @@ pip install -r requirements.txt  # 安装
 
 本项目提供训练好的模型，可以自行下载使用。下载后请将文件放在本项目的主文件夹内。
 
-链接：https://www.123pan.com/s/H6UtVv-h7ei.html
-提取码: qVxw
-
+链接：https://pan.baidu.com/s/1pW2QKDI0IEYO1_-ZoUHo_w?pwd=MeVp
+提取码：MeVp
